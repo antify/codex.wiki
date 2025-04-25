@@ -37,6 +37,9 @@ This section defines, how the interaction from the users action throught the ser
 - Server tries to find the entry which should get deleted - return `{"notFound": true}` on failure
 - Appliactions toast always (even on notFound too) success message "Deleted"
 
+# Input validation
+- Messages does never end with a dot (.)
+
 # SSR
 SSR is not supported in the antify world. Why? Antify is concepted for applications, not for content apps like a blog, webshop or website. Therefore the most biggest advantage, supporting SEO, does not exists anymore.
 
