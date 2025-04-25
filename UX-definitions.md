@@ -17,6 +17,9 @@ Inputs get validated in following usecases:
 ## Server side
 - On reading the request body from a http request (post or put), all elements of the whole form get validated
 
+## General
+- Messages does never end with a dot (.)
+
 # CRUD behave
 This section defines, how the interaction from the users action throught the server back to the client for CRUD operations should looks like.
 
@@ -37,8 +40,6 @@ This section defines, how the interaction from the users action throught the ser
 - Server tries to find the entry which should get deleted - return `{"notFound": true}` on failure
 - Appliactions toast always (even on notFound too) success message "Deleted"
 
-# Input validation
-- Messages does never end with a dot (.)
 
 # SSR
 SSR is not supported in the antify world. Why? Antify is concepted for applications, not for content apps like a blog, webshop or website. Therefore the most biggest advantage, supporting SEO, does not exists anymore.
